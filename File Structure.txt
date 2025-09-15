@@ -1,0 +1,5 @@
+/NoorConnect
+│
+├── index.html       ← main page (signup, feed, Sathwik Wall)
+├── style.css        ← all styling
+└── script.js        ← JS functionality (signup, feed, posts)

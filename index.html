@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NoorConnect</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">NC</div>
+    <h1>నూర్ కనెక్ట్</h1>
+
+    <!-- Sign-Up / Sign-In Form -->
+    <div id="signupDiv">
+        <h2>సైన్ అప్ / సైన్ ఇన్</h2>
+        <input type="text" id="name" placeholder="పూర్తి పేరు">
+        <input type="text" id="roll" placeholder="రోల్ నంబర్">
+        <input type="text" id="branch" placeholder="శాఖ">
+        <input type="text" id="college" placeholder="కాలేజ్ పేరు">
+        <textarea id="sathwik" placeholder="సత్విక్ గురించి మీ అభిప్రాయం ఏమిటి?" rows="3"></textarea>
+        <button onclick="signup()">ప్రవేశించండి</button>
+    </div>
+
+    <!-- Feed Section -->
+    <div id="feedDiv" style="display:none;">
+        <h2>స్వాగతం, <span id="userNameDisplay"></span>!</h2>
+        <textarea id="newPost" placeholder="మీరు ఏమి పంచుకోవాలనుకుంటున్నారు?" rows="2"></textarea>
+        <button onclick="addPost()">పోస్ట్ చేయండి</button>
+
+        <div class="feed" id="feedArea">
+            <h3>ఫీడ్:</h3>
+        </div>
+
+        <div class="sathwik-wall" id="sathwikWall">
+            <h3>సత్విక్ వాల్:</h3>
+            <p id="sathwikText"></p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
